@@ -1,3 +1,6 @@
+> **Archived.** This skill moved to the [agent-skills](https://github.com/bassfredes/agent-skills) catalog
+> (plugin `d2-diagrams`), where it is maintained. This repository is kept read-only as its last standalone version.
+
 # D2 Diagrams Skill
 
 A Claude Code (and other agent) skill for diagrams-as-code with
